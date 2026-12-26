@@ -120,7 +120,7 @@ class ProfileView extends GetView<ProfileController> {
             _SettingsTile(
               icon: Icons.privacy_tip_outlined,
               title: 'Privacy Policy'.tr,
-              onTap: () => _launchUrl('https://raw.githubusercontent.com/Harshil258/arfix/main/PRIVACY_POLICY.md'),
+              onTap: () => _launchUrl('https://artilefix.com/privacy-policy'),
             ),
             _SettingsTile(
               icon: Icons.description_outlined,
